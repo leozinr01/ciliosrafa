@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.DS_Store
+*.local
+dev-server.log
+
+# vídeos temporários extras (opções não usadas)
+public/videos/alt-eye-brush.mp4
+public/videos/alt-mascara.mp4
